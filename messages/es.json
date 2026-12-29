@@ -207,6 +207,21 @@
       "tests": "Tests automatizados"
     }
   },
+  "Cantico": {
+    "Metadata": {
+      "title": "Cântico",
+      "description": "Cântico es una PWA para ministerios de alabanza que reúne repertorio, eventos, setlists, ensayos, escalas, sugerencias y notificaciones push en un solo lugar. Next.js 16, PostgreSQL con Drizzle, Better Auth, un worker Node.js y Web Push.",
+      "keywords": "gestión de alabanza, ministerio de alabanza, repertorio musical, setlist, escalas, PWA, offline, notificaciones push, Next.js, React, TypeScript, PostgreSQL, Drizzle, Better Auth, Redis, Web Push"
+    },
+    "title": "Gestión completa para ministerios de alabanza, del setlist al ensayo",
+    "description": "Cântico es una aplicación web progresiva (PWA) mobile-first para ministerios de alabanza e iglesias con varias organizaciones y suborganizaciones. Cada contexto gestiona su propio repertorio oficial y canciones externas con versiones, tonos, BPM y enlaces a acordes, eventos con setlists y escalas, ensayos, agenda, historial de eventos finalizados, sugerencias de canciones, miembros, invitaciones y notificaciones. La organización principal funciona como hub y los módulos pueden activarse o desactivarse por suborganización.\n\nLos datos viven en PostgreSQL con Drizzle ORM y todos los cambios están aislados por organización. Better Auth gestiona sesiones, inicio de sesión con email y Google, invitaciones por email o enlace y recuperación de contraseña, con rate limiting compartido en Redis mediante scripts Lua atómicos y TLS estricto. Los eventos pueden compartirse con enlaces cuyos tokens se guardan solo como hash, con códigos QR, exportación ICS y una página pública de solo lectura; el historial conserva el equipo y el setlist de los eventos finalizados.\n\nLa app es una PWA completa: el service worker versionado precarga los assets, guarda snapshots de eventos y repertorio en IndexedDB por usuario y permite la lectura offline con las mutaciones bloqueadas. Las notificaciones Web Push las envía un worker Node.js independiente, ejecutado por Cron en Coolify, que agrupa cambios, reintenta con backoff exponencial, revoca suscripciones inválidas y aplica la retención de notificaciones y auditoría. Por debajo corre Next.js 16 con App Router, React 19, TypeScript, Tailwind CSS 4, caché privado por sesión y View Transitions.\n\nCada persona puede crear un avatar SVG por capas, elegir esquemas de tema claros y oscuros, incluido OLED, y personalizar la identidad de la organización con logos propias e inversión de colores por tema. La seguridad y la calidad forman parte del producto: CSP y HSTS, auditoría, exportación personal en JSON, anonimización, tokens de enlaces compartidos en hash, almacenamiento compatible con S3, 377 pruebas automatizadas en Vitest, pruebas de integración contra PostgreSQL y end-to-end en Playwright con accesibilidad axe, comprobaciones de drift de Drizzle y detección de secretos en CI.",
+    "metrics": {
+      "tests": "Pruebas automatizadas",
+      "migrations": "Migraciones versionadas",
+      "modules": "Módulos activables",
+      "roles": "Niveles de acceso"
+    }
+  },
   "AllProjects": {
     "metaTitle": "Proyectos",
     "metaDescription": "Explora todos los proyectos de Esdras Santos: aplicaciones web full-stack, plataformas de e-commerce headless, herramientas de escritorio y apps móviles.",

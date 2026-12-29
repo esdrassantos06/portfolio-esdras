@@ -1,5 +1,6 @@
 import type { StaticImageData } from "next/image";
 import pcbyteMockup from "../../public/projects-mockup/pcbyte.webp";
+import canticoMockup from "../../public/projects-mockup/cantico.webp";
 import jwebMockup from "../../public/projects-mockup/jweb.webp";
 import moduloserviceMockup from "../../public/projects-mockup/moduloservice.webp";
 import folgaMockup from "../../public/projects-mockup/folga.webp";
@@ -62,6 +63,9 @@ const tech = {
   flask: "Flask",
   pywebview: "pywebview",
   pyinstaller: "PyInstaller",
+  brevo: "Brevo",
+  garage: "Garage S3",
+  webPush: "Web Push",
 } as const;
 
 type TechName = (typeof tech)[keyof typeof tech];
@@ -85,6 +89,39 @@ export interface Project {
 }
 
 const catalog: Record<string, Project> = {
+  cantico: {
+    slug: "cantico",
+    name: "Cântico",
+    image: canticoMockup,
+    demo: "https://cantico-pi.vercel.app",
+    code: "https://github.com/esdrassantos06/cantico",
+    technologies: [
+      tech.next,
+      tech.ts,
+      tech.react,
+      tech.tailwind,
+      tech.pg,
+      tech.drizzle,
+      tech.betterAuth,
+      tech.redis,
+      tech.zod,
+      tech.vitest,
+      tech.playwright,
+      tech.docker,
+      tech.brevo,
+      tech.garage,
+      tech.webPush,
+    ],
+    metrics: [
+      { value: "377", label: "tests" },
+      { value: "35", label: "migrations" },
+      { value: "7", label: "modules" },
+      { value: "5", label: "roles" },
+    ],
+    namespace: "Cantico",
+    featuredHome: true,
+  },
+
   pcbyte: {
     slug: "pcbyte",
     name: "PCByte",

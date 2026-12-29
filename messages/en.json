@@ -207,6 +207,21 @@
       "tests": "Automated tests"
     }
   },
+  "Cantico": {
+    "Metadata": {
+      "title": "Cântico",
+      "description": "Cântico is a PWA for worship ministries that brings together repertoire, events, setlists, rehearsals, schedules, song suggestions and push notifications in one place. Next.js 16, PostgreSQL with Drizzle, Better Auth, a Node.js worker and Web Push.",
+      "keywords": "worship management, worship ministry, song repertoire, setlist, schedules, PWA, offline, push notifications, Next.js, React, TypeScript, PostgreSQL, Drizzle, Better Auth, Redis, Web Push"
+    },
+    "title": "Complete worship ministry management, from setlist to rehearsal",
+    "description": "Cântico is a mobile-first progressive web app (PWA) for worship ministries and churches that run multiple organizations and sub-organizations. Each context manages its own official and external song catalogue with versions, keys, BPM and chord links, events with setlists and team schedules, rehearsals, agenda, finished event history, song suggestions, members, invitations and notifications. The main organization works as a hub and modules can be enabled or disabled per sub-organization.\n\nData lives in PostgreSQL with Drizzle ORM and every change is isolated by organization. Better Auth handles sessions, email and Google sign-in, email or link invitations and password recovery, backed by shared Redis rate limiting through atomic Lua scripts and strict TLS. Events can be shared through links whose tokens are stored only as hashes, with QR codes, ICS export and a public read-only page; the history preserves the team and setlist of finished events.\n\nThe app is a full PWA: the versioned service worker precaches assets, stores event and repertoire snapshots in per-user IndexedDB and enables offline reading with mutations blocked. Web Push notifications are sent by a separate Node.js worker, run by Cron on Coolify, which groups changes, retries with exponential backoff, revokes invalid subscriptions and applies notification and audit retention. Under the hood it runs Next.js 16 with App Router, React 19, TypeScript, Tailwind CSS 4, private per-session cache and View Transitions.\n\nEach person can build a layered SVG avatar, choose light and dark theme schemes including OLED, and customize organization branding with dedicated logos and theme-based colour inversion. Security and quality are part of the product: CSP and HSTS, audit logs, personal JSON export, anonymization, hashed share tokens, S3-compatible storage, 377 automated Vitest tests, PostgreSQL integration tests and Playwright end-to-end tests with axe accessibility checks, Drizzle drift checks and secret scanning in CI.",
+    "metrics": {
+      "tests": "Automated tests",
+      "migrations": "Versioned migrations",
+      "modules": "Toggleable modules",
+      "roles": "Access levels"
+    }
+  },
   "AllProjects": {
     "metaTitle": "Projects",
     "metaDescription": "Browse every project built by Esdras Santos: full-stack web apps, headless e-commerce platforms, desktop tools and mobile apps.",
