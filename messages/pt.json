@@ -207,6 +207,21 @@
       "tests": "Testes automatizados"
     }
   },
+  "Cantico": {
+    "Metadata": {
+      "title": "Cântico",
+      "description": "O Cântico é uma PWA para ministérios de louvor que junta repertório, eventos, setlists, ensaios, escalas, sugestões e notificações push num só lugar. Next.js 16, PostgreSQL com Drizzle, Better Auth, worker Node.js e Web Push.",
+      "keywords": "gestão de louvor, ministério de louvor, repertório musical, setlist, escalas, PWA, offline, notificações push, Next.js, React, TypeScript, PostgreSQL, Drizzle, Better Auth, Redis, Web Push"
+    },
+    "title": "Gestão completa para ministérios de louvor, da setlist ao ensaio",
+    "description": "O Cântico é uma aplicação web progressiva (PWA) mobile-first para ministérios de louvor e igrejas com várias organizações e suborganizações. Cada contexto gere o seu repertório oficial e músicas externas com versões, tons, BPM e ligações para cifras, eventos com setlists e escalas, ensaios, agenda, histórico de eventos finalizados, sugestões de louvores, membros, convites e notificações. A organização principal funciona como hub e os módulos podem ser ativados ou desativados por suborganização.\n\nOs dados vivem em PostgreSQL com Drizzle ORM e todas as alterações são isoladas por organização. O Better Auth trata de sessões, login por email e Google, convites por email ou link e recuperação de palavra-passe, com rate limiting partilhado em Redis através de scripts Lua atómicos e TLS estrito. Os eventos podem ser partilhados por link com tokens guardados apenas como hash, incluem QR code, exportação ICS e uma página pública de leitura; o histórico preserva a equipa e o setlist dos eventos finalizados.\n\nA app é uma PWA completa: o service worker versiona o precache, guarda snapshots de eventos e repertório em IndexedDB por utilizador e permite leitura offline sem mutações. As notificações Web Push são enviadas por um worker Node.js independente, executado por Cron no Coolify, que agrupa alterações, tenta novamente com backoff exponencial, revoga inscrições inválidas e aplica a retenção de notificações e auditoria. Por baixo corre Next.js 16 com App Router, React 19, TypeScript, Tailwind CSS 4, cache privado por sessão e View Transitions.\n\nCada pessoa pode montar um avatar SVG em camadas, escolher entre esquemas de tema claros e escuros, incluindo OLED, e personalizar a identidade da organização com logos próprias e inversão de cores por tema. A segurança e a qualidade fazem parte do produto: CSP e HSTS, auditoria, exportação pessoal em JSON, anonimização, tokenização de links partilhados, armazenamento S3-compatible, 377 testes automatizados em Vitest, testes de integração contra PostgreSQL e end-to-end em Playwright com acessibilidade axe, verificações de drift do Drizzle e deteção de segredos no CI.",
+    "metrics": {
+      "tests": "Testes automatizados",
+      "migrations": "Migrações versionadas",
+      "modules": "Módulos ativáveis",
+      "roles": "Níveis de acesso"
+    }
+  },
   "AllProjects": {
     "metaTitle": "Projetos",
     "metaDescription": "Explora todos os projetos do Esdras Santos: aplicações web full-stack, plataformas de e-commerce headless, ferramentas desktop e apps móveis.",
